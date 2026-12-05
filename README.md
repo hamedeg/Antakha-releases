@@ -51,7 +51,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### المشغّل
 - يشغّل HLS وDASH وMPEG-TS وMP4 وMKV وRTSP وغيرها.
-- **البحث عن ترجمة على الإنترنت** (subdl.com) من زر الترجمة: تختار اللغة والنسخة التي تناسب الفيديو، ويُفتح ملف الحلقة الصحيحة من حزم المواسم الكاملة.
+- **البحث عن ترجمة على الإنترنت** (subdl.com) من زر الترجمة: تختار اللغة والنسخة التي تناسب الفيديو، ويُفتح ملف الحلقة الصحيحة من حزم المواسم الكاملة. تبقى الترجمة محفوظة مع الفيلم أو الحلقة، مع توقيتها.
 - الترجمة: اختيارها، أو تحميل ملف ترجمة (مع قراءة ملفات الترجمة العربية القديمة بشكل صحيح)، و**ضبط توقيتها**، و**شكلها** (الحجم، ولون النص، والخلفية، والموضع)، وتحديد لغة الصوت والترجمة المفضلة.
 - اختيار الجودة ومسار الصوت، والسرعة من 0.25 إلى 3x، وأبعاد الصورة (Fit / Zoom / Fill)، وتدوير الشاشة.
 - اللمس: نقرتان للتقديم أو الإرجاع 10 ثوانٍ، والسحب لضبط السطوع والصوت، وقفل الشاشة من اللمس.
@@ -75,6 +75,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 ### المفضلة والتنزيلات والبحث
 - مفضلة وسجل مشاهدة لجميع القوائم.
 - **تنزيل** الأفلام والحلقات للمشاهدة دون إنترنت، مع خيار "Wi-Fi فقط".
+- **تحرير المساحة** من الإعدادات: حذف الترجمات المحفوظة أو التنزيلات أو الملفات المؤقتة، حسب اختيارك، مع عرض حجم كل منها.
 - **بحث شامل** في جميع القوائم والراديو معًا، مع تصفية: الكل، مباشر، أفلام، مسلسلات، راديو.
 
 ### قفل الأطفال
@@ -84,6 +85,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### الإحصائيات
 - وقت المشاهدة والاستماع لكل يوم، والقنوات والمحطات الأكثر تشغيلًا، مع اختيار الفترة.
+- **استهلاك الإنترنت:** الإجمالي والمتوسط اليومي، مقسّمًا إلى المباشر والأفلام والمسلسلات والراديو والتنزيلات وغيرها.
 
 ### ميزات أخرى
 - **العربية / English** من الزر في الأعلى أو من الإعدادات، أو حسب لغة الجهاز.
@@ -137,7 +139,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### Player
 - Plays HLS, DASH, MPEG-TS, MP4, MKV, RTSP and more.
-- **Find subtitles online** (subdl.com) from the subtitles button: choose the language and release that fit your video; season packs open at the right episode.
+- **Find subtitles online** (subdl.com) from the subtitles button: choose the language and release that fit your video; season packs open at the right episode. Subtitles stay saved with the movie or episode, with their timing.
 - Subtitles: pick one, load a file (old Arabic subtitle files read correctly), **adjust timing**, **style** (size, text color, background, position); preferred audio and subtitle language.
 - Quality and audio track, speed from 0.25x to 3x, aspect (Fit / Zoom / Fill), rotation.
 - Touch: double-tap to skip 10 s, swipe for brightness and volume, touch lock.
@@ -161,6 +163,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 ### Favorites, downloads and search
 - Favorites and history across all playlists.
 - **Downloads** of movies and episodes to watch offline, with a Wi-Fi only option.
+- **Free up space** in Settings: remove saved subtitles, downloads or temporary files, you choose, with the size of each.
 - **Global search** across every playlist and the radio, filtered by All / Live / Movies / Series / Radio.
 
 ### Parental lock
@@ -170,6 +173,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### Statistics
 - Watching and listening time per day, top channels and stations, with a date filter.
+- **Internet use:** total and daily average, split into live, movies, series, radio, downloads and the rest.
 
 ### More
 - **Arabic / English** from the top bar or Settings, or follow the phone language.
