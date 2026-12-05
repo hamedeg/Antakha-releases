@@ -18,6 +18,14 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ## العربية
 
+### الشكل والتنقّل
+- **شاشة رئيسية** فيها عرض بيقلّب لوحده لأحدث الأفلام والمسلسلات (تشغيل، مفضلة، تفاصيل)، وصفوف: كمّل المشاهدة، أفلام جديدة، مسلسلات جديدة، قنوات اتفرجت عليها، المفضلة.
+- **شريط تحت:** الرئيسية، مباشر، أفلام، مسلسلات، راديو، إحصائيات.
+- **قائمة جانبية** فيها حسابك (الاسم والمستخدم وتاريخ الانتهاء)، وتحديث القائمة ودليل البرامج، وبيانات الحساب، والنسخة الاحتياطية.
+- **حسابات:** لو عندك أكتر من قائمة، تختار اللي يظهر في الرئيسية.
+- **مظهر ليلي** بخلفية كحلي متدرّجة و**مظهر نهاري** فاتح، وزرار للمظهر واللغة فوق.
+- **شاشة ترحيب** أول مرة: Xtream أو رابط M3U أو ملف أو استرجاع نسخة احتياطية.
+
 ### القوائم
 - **رابط M3U / M3U8**، أو **ملف** من الموبايل، أو **حساب Xtream Codes** (السيرفر واسم المستخدم والباسورد).
 - القائمة بتتحفظ على الموبايل، فتشتغل حتى من غير نت.
@@ -76,7 +84,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - وقت المشاهدة والاستماع لكل يوم، وأكتر القنوات والمحطات، مع اختيار الفترة.
 
 ### حاجات تانية
-- **عربي / English** من الإعدادات، أو على لغة الموبايل.
+- **عربي / English** من الزرار اللي فوق أو الإعدادات، أو على لغة الموبايل.
 - **نسخة احتياطية واسترجاع:** القوائم والمفضلة والإعدادات والأقفال في ملف واحد.
 - **إشعار بالتحديثات** لما تنزل نسخة جديدة، وصفحة "عن التطبيق" فيها الجديد.
 - **أندرويد TV:** التحكم كله بالريموت، وبيظهر في قايمة تطبيقات التلفزيون.
@@ -93,6 +101,14 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 ---
 
 ## English
+
+### Look and navigation
+- **Home screen** with a carousel of the newest movies and series (Play, Favorite, Details) and rows: continue watching, new movies, new series, channels you watched, favorites.
+- **Bottom bar:** Home, Live, Movies, Series, Radio, Stats.
+- **Side menu** with your profile (name, login, end date), update playlist and TV guide, account info and backup.
+- **Profiles:** with several playlists, choose the one Home shows.
+- **Night theme** with a navy gradient and a light **Day theme**, with theme and language buttons in the top bar.
+- **Welcome screen** on first start: Xtream, M3U link, file, or restore a backup.
 
 ### Playlists
 - **M3U / M3U8 link**, a **file** on the phone, or an **Xtream Codes account** (server, username, password).
@@ -152,7 +168,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - Watching and listening time per day, top channels and stations, with a date filter.
 
 ### More
-- **Arabic / English** in Settings, or follow the phone language.
+- **Arabic / English** from the top bar or Settings, or follow the phone language.
 - **Backup & restore:** playlists, favorites, settings and locks in one file.
 - **Update notifications** when a new version is out, and an About screen with what is new.
 - **Android TV:** fully usable with the remote; appears in the TV launcher.
