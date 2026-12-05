@@ -49,6 +49,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - مكتبات الأفلام والمسلسلات بصور الخادم وقصصه وطاقم التمثيل، مع الاتصال بالشبكة المنزلية أولًا.
 - مزامنة موضع التوقف وما شاهدته مع تطبيقات Plex الأخرى في الاتجاهين، وترجمات الخادم، والتحويل من الخادم للملفات التي لا يشغّلها الهاتف.
 - **الموسيقى:** الفنانون والألبومات والأغاني، مع تشغيل الكل أو التشغيل العشوائي في الخلفية وفي أندرويد أوتو.
+- **قائمة المشاهدة** في Plex، و**الصور** بملء الشاشة مع التكبير وعرض الشرائح، و**البث المباشر** من موالف الخادم إن وُجد.
 
 ### دليل البرامج (EPG)
 - البرنامج الحالي والتالي أسفل اسم القناة وفي المشغّل.
@@ -80,7 +81,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### المفضلة والتنزيلات والبحث
 - مفضلة وسجل مشاهدة لجميع القوائم.
-- **تنزيل** الأفلام والحلقات للمشاهدة دون إنترنت، مع خيار "Wi-Fi فقط".
+- **تنزيل** الأفلام والحلقات للمشاهدة دون إنترنت، أو موسم كامل مرة واحدة، مع خيار "Wi-Fi فقط".
 - **تحرير المساحة** من الإعدادات: حذف الترجمات المحفوظة أو التنزيلات أو الملفات المؤقتة، حسب اختيارك، مع عرض حجم كل منها.
 - **بحث شامل** في جميع القوائم والراديو معًا، مع تصفية: الكل، مباشر، أفلام، مسلسلات، راديو.
 
@@ -143,6 +144,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - Movie and TV libraries with the server's posters, plot and cast; your home network is tried first.
 - Resume and watched status synced both ways with your other Plex apps, server subtitles, and server conversion for files the phone cannot play.
 - **Music:** artists, albums and songs; play all or shuffle in the background and in Android Auto.
+- Your Plex **watchlist**, **photos** full screen with zoom and slideshow, and **live TV** from the server's tuner when it has one.
 
 ### TV guide (EPG)
 - What is on now and next, under each channel and in the player.
@@ -174,7 +176,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### Favorites, downloads and search
 - Favorites and history across all playlists.
-- **Downloads** of movies and episodes to watch offline, with a Wi-Fi only option.
+- **Downloads** of movies and episodes, or a whole season at once, to watch offline, with a Wi-Fi only option.
 - **Free up space** in Settings: remove saved subtitles, downloads or temporary files, you choose, with the size of each.
 - **Global search** across every playlist and the radio, filtered by All / Live / Movies / Series / Radio.
 
