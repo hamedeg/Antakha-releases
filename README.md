@@ -8,9 +8,9 @@
   <a href="https://github.com/hamedeg/Antakha-releases/releases/latest"><b>⬇️ Download the latest APK · تنزيل أحدث إصدار</b></a>
 </p>
 
-Free, no ads, no account. Antakha is a player only: it comes with no channels. Add your own M3U playlist or Xtream account.
+Free, no ads, no account. Antakha is a player only: it comes with no channels. Add your own M3U playlist, Xtream account or Plex server.
 
-مجاني، بلا إعلانات ولا تسجيل. أنتخا مشغّل فقط ولا يتضمن أي قنوات، وتضيف أنت قائمة M3U أو حساب Xtream الخاص بك.
+مجاني، بلا إعلانات ولا تسجيل. أنتخا مشغّل فقط ولا يتضمن أي قنوات، وتضيف أنت قائمة M3U أو حساب Xtream أو خادم Plex الخاص بك.
 
 [العربية](#العربية) · [English](#english)
 
@@ -27,7 +27,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **شاشة ترحيب** عند أول تشغيل: Xtream أو رابط M3U أو ملف أو استعادة نسخة احتياطية.
 
 ### القوائم
-- **رابط M3U / M3U8**، أو **ملف** من الجهاز، أو **حساب Xtream Codes** (الخادم واسم المستخدم وكلمة المرور).
+- **رابط M3U / M3U8**، أو **ملف** من الجهاز، أو **حساب Xtream Codes** (الخادم واسم المستخدم وكلمة المرور)، أو **خادم Plex**.
 - تُحفظ القائمة على الجهاز، فتعمل حتى دون اتصال بالإنترنت.
 - تحديث تلقائي لجميع القوائم كل ليلة، لتكون الأفلام والحلقات الجديدة جاهزة في الصباح.
 - حالة كل قسم في القائمة: مباشر، أفلام، مسلسلات.
@@ -41,8 +41,14 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - البحث داخل القائمة، وإخفاء ما شاهدته.
 - **متابعة المشاهدة:** تستأنف الأفلام والحلقات من حيث توقفت.
 - صفحة تفاصيل للفيلم أو المسلسل: القصة، والتقييم، و**طاقم التمثيل بالصور**، وتاريخ الإصدار، والمدة، والنوع، والإخراج، والبلد، والتصنيف العمري، والإعلان، والمواسم والحلقات.
-- **معلومات من TMDB:** تُستكمل معلومات الأفلام والمسلسلات تلقائيًا دون أي إعداد، حتى لقوائم M3U.
+- **معلومات من TMDB:** تُستكمل معلومات الأفلام والمسلسلات تلقائيًا، حتى لقوائم M3U، بعد إضافة مفتاح TMDB المجاني الخاص بك في الإعدادات.
 - شعارات القنوات، وإن لم يتوفر شعار يظهر الحرف الأول بلون مميز.
+
+### Plex
+- أضف خادم Plex الموجود في منزلك كقائمة، وتسجّل الدخول برمز في plex.tv/link دون كتابة كلمة المرور في التطبيق.
+- مكتبات الأفلام والمسلسلات بصور الخادم وقصصه وطاقم التمثيل، مع الاتصال بالشبكة المنزلية أولًا.
+- مزامنة موضع التوقف وما شاهدته مع تطبيقات Plex الأخرى في الاتجاهين، وترجمات الخادم، والتحويل من الخادم للملفات التي لا يشغّلها الهاتف.
+- **الموسيقى:** الفنانون والألبومات والأغاني، مع تشغيل الكل أو التشغيل العشوائي في الخلفية وفي أندرويد أوتو.
 
 ### دليل البرامج (EPG)
 - البرنامج الحالي والتالي أسفل اسم القناة وفي المشغّل.
@@ -51,7 +57,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### المشغّل
 - يشغّل HLS وDASH وMPEG-TS وMP4 وMKV وRTSP وغيرها.
-- **البحث عن ترجمة على الإنترنت** (subdl.com) من زر الترجمة: تختار اللغة والنسخة التي تناسب الفيديو، ويُفتح ملف الحلقة الصحيحة من حزم المواسم الكاملة. تبقى الترجمة محفوظة مع الفيلم أو الحلقة، مع توقيتها.
+- **البحث عن ترجمة على الإنترنت** (subdl.com، بمفتاحك المجاني من الإعدادات) من زر الترجمة: تختار اللغة والنسخة التي تناسب الفيديو، ويُفتح ملف الحلقة الصحيحة من حزم المواسم الكاملة. تبقى الترجمة محفوظة مع الفيلم أو الحلقة، مع توقيتها.
 - الترجمة: اختيارها، أو تحميل ملف ترجمة (مع قراءة ملفات الترجمة العربية القديمة بشكل صحيح)، و**ضبط توقيتها**، و**شكلها** (الحجم، ولون النص، والخلفية، والموضع)، وتحديد لغة الصوت والترجمة المفضلة.
 - اختيار الجودة ومسار الصوت، والسرعة من 0.25 إلى 3x، وأبعاد الصورة (Fit / Zoom / Fill)، وتدوير الشاشة.
 - اللمس: نقرتان للتقديم أو الإرجاع 10 ثوانٍ، والسحب لضبط السطوع والصوت، وقفل الشاشة من اللمس.
@@ -115,7 +121,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **Welcome screen** on first start: Xtream, M3U link, file, or restore a backup.
 
 ### Playlists
-- **M3U / M3U8 link**, a **file** on the phone, or an **Xtream Codes account** (server, username, password).
+- **M3U / M3U8 link**, a **file** on the phone, an **Xtream Codes account** (server, username, password), or a **Plex server**.
 - Playlists are kept on the device, so they work offline.
 - Every playlist updates by itself each night, so new movies and episodes are ready in the morning.
 - Per-section status for each playlist: Live, Movies, Series.
@@ -129,8 +135,14 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - Search inside the playlist; hide what you have watched.
 - **Continue watching:** movies and episodes resume where you stopped.
 - Details page for movies and series: plot, rating, **cast with photos**, release date, length, genre, director, country, age rating, trailer, seasons and episodes.
-- **TMDB info:** movie and series details are filled in automatically with no setup, also for M3U playlists.
+- **TMDB info:** movie and series details are filled in automatically, also for M3U playlists, once you add your own free TMDB key in Settings.
 - Channel logos, with a colored letter when there is none.
+
+### Plex
+- Add the Plex server you have at home as a playlist; sign in with a code at plex.tv/link, never typing your password in the app.
+- Movie and TV libraries with the server's posters, plot and cast; your home network is tried first.
+- Resume and watched status synced both ways with your other Plex apps, server subtitles, and server conversion for files the phone cannot play.
+- **Music:** artists, albums and songs; play all or shuffle in the background and in Android Auto.
 
 ### TV guide (EPG)
 - What is on now and next, under each channel and in the player.
@@ -139,7 +151,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### Player
 - Plays HLS, DASH, MPEG-TS, MP4, MKV, RTSP and more.
-- **Find subtitles online** (subdl.com) from the subtitles button: choose the language and release that fit your video; season packs open at the right episode. Subtitles stay saved with the movie or episode, with their timing.
+- **Find subtitles online** (subdl.com, with your own free key from Settings) from the subtitles button: choose the language and release that fit your video; season packs open at the right episode. Subtitles stay saved with the movie or episode, with their timing.
 - Subtitles: pick one, load a file (old Arabic subtitle files read correctly), **adjust timing**, **style** (size, text color, background, position); preferred audio and subtitle language.
 - Quality and audio track, speed from 0.25x to 3x, aspect (Fit / Zoom / Fill), rotation.
 - Touch: double-tap to skip 10 s, swipe for brightness and volume, touch lock.
