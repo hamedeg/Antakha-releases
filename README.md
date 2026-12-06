@@ -60,8 +60,10 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - البرنامج الحالي والتالي أسفل اسم القناة وفي المشغّل.
 - يعمل مع **Xtream**، ومع **قوائم M3U** عبر رابط XMLTV (من القائمة نفسها أو رابط تضيفه أنت، مع دعم ملفات ‎.xml.gz).
 - **تذكير:** اضغط على برنامج قادم ليصلك إشعار قبله بخمس دقائق، وتفتح منه القناة مباشرة.
+- **الانتقال عند البداية:** اختر برنامجًا قادمًا على قناة أخرى، فيسألك المشغّل عند بدايته «انتقل؟» أو ينتقل إليه تلقائيًا.
+- **«أين يُعرض؟»:** البحث ← دليل البرامج يجد البرنامج أو المسلسل في دليل كل قنواتك: الآن والعرض القادم والإعادة، مع المشاهدة أو التذكير أو التسجيل.
 - **دليل بجدول زمني** (القائمة الجانبية): القنوات في صفوف والوقت بالعرض.
-- **المباريات** (القائمة الجانبية): مباريات كرة القدم أمس واليوم وغدًا، مع قنوات قائمتك التي تنقلها. تابع **أنديتك** وتلقَّ **تنبيهًا** قبل مبارياتها. وتأتي الدوريات المحلية من دليل برامج قنواتك، أو من API-Football بمفتاحك المجاني. وتصلك أهداف أنديتك ونتيجتها النهائية، مع «أنديتي اليوم» في الرئيسية، و**أداة للشاشة الرئيسية**.
+- **المباريات** (القائمة الجانبية): مباريات كرة القدم أمس واليوم وغدًا، مع قنوات قائمتك التي تنقلها. اختر **مبارياتي الليلة** (حتى 4) لتنتقل بينها من المشغّل مع حالة كل مباراة ونتيجتها. تابع **أنديتك** وتلقَّ **تنبيهًا** قبل مبارياتها. وتأتي الدوريات المحلية من دليل برامج قنواتك، أو من API-Football بمفتاحك المجاني. وتصلك أهداف أنديتك ونتيجتها النهائية، مع «أنديتي اليوم» في الرئيسية، و**أداة للشاشة الرئيسية**.
 - **المشاهدة الاستدراكية:** شاهد البرامج التي عُرضت، أو البرنامج الحالي من بدايته، إن كان مزوّدك يحتفظ بها (أرشيف Xtream أو catch-up في M3U).
 - **التسجيل:** سجّل قناة مباشرة الآن، أو برنامجًا في موعده من الدليل.
 
@@ -72,6 +74,8 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - اختيار الجودة ومسار الصوت، والسرعة من 0.25 إلى 3x، وأبعاد الصورة (Fit / Zoom / Fill)، وتدوير الشاشة.
 - اللمس: نقرتان للتقديم أو الإرجاع 10 ثوانٍ، والسحب لضبط السطوع والصوت، وقفل الشاشة من اللمس.
 - **إعادة اتصال تلقائية:** تعود القناة المباشرة تلقائيًا إذا انقطع الإنترنت أو توقف البث.
+- **رجوع 30 ثانية في البث المباشر** حتى دون أرشيف المزوّد: تُحفظ آخر الدقائق على الجهاز أثناء المشاهدة (السهم الأيسر أو نقرتان)، مع إيقاف مؤقت للمباشر وزر **المباشر** للعودة.
+- **«ماذا يُعرض الآن»** بجانب الصورة: المفضلة أو القائمة الحالية مع البرنامج الحالي والتالي، والقناة مستمرة في العرض (السهم الأيمن أو ☰).
 - تخطي المقدمة، وتشغيل الحلقة التالية تلقائيًا، ومؤقت النوم.
 - صورة داخل صورة (PiP)، والفتح في تطبيق آخر، ومعلومات البث (الدقة، والترميز، ومعدل البيانات).
 - زر **القناة السابقة**، وتغيير القناة بالأرقام من جهاز التحكم.
@@ -95,7 +99,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - مفضلة وسجل مشاهدة لجميع القوائم.
 - **تنزيل** الأفلام والحلقات للمشاهدة دون إنترنت، أو موسم كامل مرة واحدة، مع خيار "Wi-Fi فقط".
 - **تحرير المساحة** من الإعدادات: حذف الترجمات المحفوظة أو التنزيلات أو الملفات المؤقتة، حسب اختيارك، مع عرض حجم كل منها.
-- **بحث شامل** في جميع القوائم والراديو معًا، مع تصفية: الكل، مباشر، أفلام، مسلسلات، راديو.
+- **بحث شامل** في جميع القوائم والراديو ودليل البرامج معًا، مع تصفية: الكل، مباشر، أفلام، مسلسلات، راديو، دليل البرامج.
 
 ### قفل الأطفال
 - رمز سري لقفل التصنيفات أو القوائم بالكامل.
@@ -172,8 +176,10 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - What is on now and next, under each channel and in the player.
 - Works with **Xtream**, and with **M3U playlists** through an XMLTV link (from the playlist or one you add; .xml.gz supported).
 - **Reminders:** tap a coming program to get a notification 5 minutes before it starts.
+- **Switch when it starts:** choose a coming program on another channel; the player asks to change to it when it starts, or changes by itself.
+- **Where is it on?** Search → TV guide finds a program or series in the guide of all your channels: on now, the next showing and the repeats, to watch, remind or record.
 - **Timeline guide** (side menu): channels in rows, time running across.
-- **Matches** (side menu): football matches of yesterday, today and tomorrow, with the channels of your playlist that show them. Follow **your clubs** and get an **alert** before their matches. Local leagues come from the TV guide of your channels, or from API-Football with your own free key. Goals and final score of your clubs, **My clubs today** on Home, and a **home screen widget**.
+- **Matches** (side menu): football matches of yesterday, today and tomorrow, with the channels of your playlist that show them. Pick **my matches tonight** (up to 4) to switch between them from the player, with each one's state and score. Follow **your clubs** and get an **alert** before their matches. Local leagues come from the TV guide of your channels, or from API-Football with your own free key. Goals and final score of your clubs, **My clubs today** on Home, and a **home screen widget**.
 - **Catch-up:** watch past programs again, or the current one from its start, when your provider keeps them (Xtream archive or M3U catch-up).
 - **Recording:** record a live channel now, or a program at its time from the guide.
 
@@ -184,6 +190,8 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - Quality and audio track, speed from 0.25x to 3x, aspect (Fit / Zoom / Fill), rotation.
 - Touch: double-tap to skip 10 s, swipe for brightness and volume, touch lock.
 - **Auto-reconnect:** live channels come back by themselves after a network drop or a stuck stream.
+- **Back 30 seconds in live channels**, even without the provider's archive: the last minutes are kept on the device while you watch (left arrow or double tap), with pause on live and a **Live** button to return.
+- **What's on now** beside the picture: favorites or the current list with the program now and next, while the channel keeps playing (right arrow or ☰).
 - Skip intro, next episode automatically, sleep timer.
 - Picture-in-picture, open in another app, stream info (resolution, codec, bitrate).
 - **Previous channel** button, and number keys on a TV remote to jump to a channel.
@@ -207,7 +215,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - Favorites and history across all playlists.
 - **Downloads** of movies and episodes, or a whole season at once, to watch offline, with a Wi-Fi only option.
 - **Free up space** in Settings: remove saved subtitles, downloads or temporary files, you choose, with the size of each.
-- **Global search** across every playlist and the radio, filtered by All / Live / Movies / Series / Radio.
+- **Global search** across every playlist, the radio and the TV guide, filtered by All / Live / Movies / Series / Radio / TV guide.
 
 ### Parental lock
 - A PIN to lock categories or whole playlists.
