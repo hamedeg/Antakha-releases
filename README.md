@@ -61,7 +61,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - يعمل مع **Xtream**، ومع **قوائم M3U** عبر رابط XMLTV (من القائمة نفسها أو رابط تضيفه أنت، مع دعم ملفات ‎.xml.gz).
 - **تذكير:** اضغط على برنامج قادم ليصلك إشعار قبله بخمس دقائق، وتفتح منه القناة مباشرة.
 - **دليل بجدول زمني** (القائمة الجانبية): القنوات في صفوف والوقت بالعرض.
-- **المباريات** (القائمة الجانبية): مباريات كرة القدم أمس واليوم وغدًا، مع قنوات قائمتك التي تنقلها، وتذكير بالمباراة.
+- **المباريات** (القائمة الجانبية): مباريات كرة القدم أمس واليوم وغدًا، مع قنوات قائمتك التي تنقلها. تابع **أنديتك** وتلقَّ **تنبيهًا** قبل مبارياتها.
 - **المشاهدة الاستدراكية:** شاهد البرامج التي عُرضت، أو البرنامج الحالي من بدايته، إن كان مزوّدك يحتفظ بها (أرشيف Xtream أو catch-up في M3U).
 - **التسجيل:** سجّل قناة مباشرة الآن، أو برنامجًا في موعده من الدليل.
 
@@ -173,7 +173,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - Works with **Xtream**, and with **M3U playlists** through an XMLTV link (from the playlist or one you add; .xml.gz supported).
 - **Reminders:** tap a coming program to get a notification 5 minutes before it starts.
 - **Timeline guide** (side menu): channels in rows, time running across.
-- **Matches** (side menu): football matches of yesterday, today and tomorrow, with the channels of your playlist that show them, and a reminder.
+- **Matches** (side menu): football matches of yesterday, today and tomorrow, with the channels of your playlist that show them. Follow **your clubs** and get an **alert** before their matches.
 - **Catch-up:** watch past programs again, or the current one from its start, when your provider keeps them (Xtream archive or M3U catch-up).
 - **Recording:** record a live channel now, or a program at its time from the guide.
 
