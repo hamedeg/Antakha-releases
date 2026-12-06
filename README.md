@@ -28,8 +28,9 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### القوائم
 - **رابط M3U / M3U8**، أو **ملف** من الجهاز، أو **حساب Xtream Codes** (الخادم واسم المستخدم وكلمة المرور)، أو **خادم Plex**.
+- **مجلد على الهاتف:** تظهر كل الفيديوهات فيه أفلامًا ومسلسلات (الملفات المسماة مثل «Show S01E02» أو الموجودة في مجلدات «Season 1» تصبح مسلسلات)، مع الصور والتفاصيل من TMDB، وتُحمَّل ملفات الترجمة الموجودة بجانب الفيديو معه.
 - تُحفظ القائمة على الجهاز، فتعمل حتى دون اتصال بالإنترنت.
-- تحديث تلقائي لجميع القوائم كل ليلة، لتكون الأفلام والحلقات الجديدة جاهزة في الصباح.
+- تحديث تلقائي لجميع القوائم مرة يوميًا، في الوقت الذي تختاره (الرابعة فجرًا ما لم تغيّره).
 - حالة كل قسم في القائمة: مباشر، أفلام، مسلسلات.
 - **بيانات حساب Xtream:** تاريخ الانتهاء أسفل اسم القائمة، وإشعار قبل الانتهاء بأسبوع وبيوم، والحالة وعدد الأجهزة.
 - دعم User-Agent وReferer لكل قناة، مع إمكانية تغيير User-Agent من الإعدادات.
@@ -75,7 +76,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - زر **القناة السابقة**، وتغيير القناة بالأرقام من جهاز التحكم.
 - **Chromecast:** إرسال القناة إلى التلفاز.
 - **الشاشة المتعددة:** قناتان أو أربع قنوات مباشرة معًا، والضغط على أي شاشة ينقل الصوت إليها.
-- خيار "فتح باستخدام أنتخا" لأي رابط أو ملف فيديو من التطبيقات الأخرى.
+- خيار "فتح باستخدام أنتخا" لأي رابط أو ملف فيديو من التطبيقات الأخرى، مع البحث عن ترجمة على الإنترنت والمتابعة من حيث توقفت.
 - **الصوت الليلي:** الكلام أوضح والمشاهد الصاخبة أهدأ.
 - **بيانات الهاتف:** حد أعلى للجودة وحد شهري للاستهلاك مع إشعار.
 
@@ -134,8 +135,9 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### Playlists
 - **M3U / M3U8 link**, a **file** on the phone, an **Xtream Codes account** (server, username, password), or a **Plex server**.
+- **A folder on the phone:** every video in it shows as movies and series ("Show S01E02" files or "Season 1" folders become series), with posters and details from TMDB; subtitle files next to a video load with it.
 - Playlists are kept on the device, so they work offline.
-- Every playlist updates by itself each night, so new movies and episodes are ready in the morning.
+- Every playlist updates by itself once a day, at the time you choose (4 AM unless changed).
 - Per-section status for each playlist: Live, Movies, Series.
 - **Xtream account info:** end date under the playlist, a notification a week and a day before it ends, status and connections.
 - Per-channel User-Agent and Referer; custom User-Agent in Settings.
@@ -181,7 +183,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **Previous channel** button, and number keys on a TV remote to jump to a channel.
 - **Chromecast:** send the channel to your TV.
 - **Multiview:** 2 or 4 live channels at once; tap one to move the sound to it.
-- "Open with Antakha" for video links and files from other apps.
+- "Open with Antakha" for video links and files from other apps, with online subtitle search and resume.
 - **Night sound:** speech louder and loud scenes quieter.
 - **Mobile data:** a lower quality limit and a monthly limit with a notification.
 
