@@ -27,7 +27,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **شاشة ترحيب** عند أول تشغيل: Xtream أو رابط M3U أو ملف أو استعادة نسخة احتياطية.
 
 ### القوائم
-- **رابط M3U / M3U8**، أو **ملف** من الجهاز، أو **حساب Xtream Codes** (الخادم واسم المستخدم وكلمة المرور)، أو **خادم Plex**.
+- **رابط M3U / M3U8**، أو **ملف** من الجهاز، أو **حساب Xtream Codes** (الخادم واسم المستخدم وكلمة المرور)، أو **بوابة Stalker / MAC**، أو خادم **Plex** أو **Jellyfin** أو **Emby**، أو **مجلد مشترك على شبكة منزلك** (SMB).
 - **مجلد على الهاتف:** تظهر كل الفيديوهات فيه أفلامًا ومسلسلات (الملفات المسماة مثل «Show S01E02» أو الموجودة في مجلدات «Season 1» تصبح مسلسلات)، مع الصور والتفاصيل من TMDB، وتُحمَّل ملفات الترجمة الموجودة بجانب الفيديو معه. ويمكن إضافة مجلد التنزيلات أيضًا (بإذن الوصول إلى جميع الملفات).
 - تُحفظ القائمة على الجهاز، فتعمل حتى دون اتصال بالإنترنت.
 - تحديث تلقائي لجميع القوائم مرة يوميًا، في الوقت الذي تختاره (الرابعة فجرًا ما لم تغيّره).
@@ -61,6 +61,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - يعمل مع **Xtream**، ومع **قوائم M3U** عبر رابط XMLTV (من القائمة نفسها أو رابط تضيفه أنت، مع دعم ملفات ‎.xml.gz).
 - **تذكير:** اضغط على برنامج قادم ليصلك إشعار قبله بخمس دقائق، وتفتح منه القناة مباشرة.
 - **دليل بجدول زمني** (القائمة الجانبية): القنوات في صفوف والوقت بالعرض.
+- **المباريات** (القائمة الجانبية): مباريات كرة القدم أمس واليوم وغدًا، مع قنوات قائمتك التي تنقلها، وتذكير بالمباراة.
 - **المشاهدة الاستدراكية:** شاهد البرامج التي عُرضت، أو البرنامج الحالي من بدايته، إن كان مزوّدك يحتفظ بها (أرشيف Xtream أو catch-up في M3U).
 - **التسجيل:** سجّل قناة مباشرة الآن، أو برنامجًا في موعده من الدليل.
 
@@ -77,7 +78,8 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **Chromecast:** إرسال القناة إلى التلفاز.
 - **الشاشة المتعددة:** قناتان أو أربع قنوات مباشرة معًا، والضغط على أي شاشة ينقل الصوت إليها.
 - خيار "فتح باستخدام أنتخا" لأي رابط أو ملف فيديو من التطبيقات الأخرى، مع البحث عن ترجمة على الإنترنت والمتابعة من حيث توقفت.
-- **الصوت الليلي:** الكلام أوضح والمشاهد الصاخبة أهدأ.
+- **الصوت الليلي:** الكلام أوضح والمشاهد الصاخبة أهدأ. و**معادل صوت** بإعدادات جاهزة، و**لقطات شاشة**.
+- **ترجمة ملف الترجمة** إلى لغتك على الهاتف، و**OpenSubtitles** مصدرًا إضافيًا للترجمات.
 - **بيانات الهاتف:** حد أعلى للجودة وحد شهري للاستهلاك مع إشعار.
 
 ### الراديو
@@ -107,6 +109,9 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 ### ميزات أخرى
 - **العربية / English** من الزر في الأعلى أو من الإعدادات، أو حسب لغة الجهاز.
 - **المشاهدون:** لكل شخص مفضلته وسجله وموضع مشاهدته.
+- **المزامنة بين الأجهزة:** المفضلة والسجل وموضع المشاهدة عبر ملف تختاره (مثلًا في Google Drive).
+- صف **مقترح لك** في الرئيسية، بناءً على ما تشاهده.
+- **البصمة** بدل الرمز، وخيار لقفل التطبيق كله. ضغطة طويلة على أيقونة التطبيق لآخر قناة والبحث والمباريات.
 - **Trakt:** يُرسل ما تشاهده إلى حسابك في Trakt (بتطبيق Trakt API الخاص بك).
 - **النسخ الاحتياطي والاستعادة:** القوائم والمفضلة والإعدادات والأقفال في ملف واحد.
 - **إشعار بالتحديثات** عند صدور إصدار جديد، وصفحة "حول التطبيق" تعرض الجديد.
@@ -134,7 +139,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **Welcome screen** on first start: Xtream, M3U link, file, or restore a backup.
 
 ### Playlists
-- **M3U / M3U8 link**, a **file** on the phone, an **Xtream Codes account** (server, username, password), or a **Plex server**.
+- **M3U / M3U8 link**, a **file** on the phone, an **Xtream Codes account** (server, username, password), a **Stalker / MAC portal**, a **Plex**, **Jellyfin** or **Emby** server, or a **shared folder on your home network** (SMB).
 - **A folder on the phone:** every video in it shows as movies and series ("Show S01E02" files or "Season 1" folders become series), with posters and details from TMDB; subtitle files next to a video load with it. The Download folder works too (with All files access).
 - Playlists are kept on the device, so they work offline.
 - Every playlist updates by itself once a day, at the time you choose (4 AM unless changed).
@@ -168,6 +173,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - Works with **Xtream**, and with **M3U playlists** through an XMLTV link (from the playlist or one you add; .xml.gz supported).
 - **Reminders:** tap a coming program to get a notification 5 minutes before it starts.
 - **Timeline guide** (side menu): channels in rows, time running across.
+- **Matches** (side menu): football matches of yesterday, today and tomorrow, with the channels of your playlist that show them, and a reminder.
 - **Catch-up:** watch past programs again, or the current one from its start, when your provider keeps them (Xtream archive or M3U catch-up).
 - **Recording:** record a live channel now, or a program at its time from the guide.
 
@@ -184,7 +190,8 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **Chromecast:** send the channel to your TV.
 - **Multiview:** 2 or 4 live channels at once; tap one to move the sound to it.
 - "Open with Antakha" for video links and files from other apps, with online subtitle search and resume.
-- **Night sound:** speech louder and loud scenes quieter.
+- **Night sound:** speech louder and loud scenes quieter. **Equalizer** with ready settings, and **screenshots**.
+- **Translate a subtitle** into your language on the phone; **OpenSubtitles** as a second place to find subtitles.
 - **Mobile data:** a lower quality limit and a monthly limit with a notification.
 
 ### Radio
@@ -214,6 +221,9 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 ### More
 - **Arabic / English** from the top bar or Settings, or follow the phone language.
 - **Viewers:** each person has their own favorites, history and progress.
+- **Sync between devices:** favorites, history and progress through a file you choose (for example in Google Drive).
+- **Recommended for you** on Home, from what you watch.
+- **Fingerprint** instead of the PIN, and an option to lock the whole app. Long-press the app icon for the last channel, search and matches.
 - **Trakt:** what you watch is sent to your Trakt account (with your own Trakt API app).
 - **Backup & restore:** playlists, favorites, settings and locks in one file.
 - **Update notifications** when a new version is out, and an About screen with what is new.
