@@ -28,7 +28,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### القوائم
 - **رابط M3U / M3U8**، أو **ملف** من الجهاز، أو **حساب Xtream Codes** (الخادم واسم المستخدم وكلمة المرور)، أو **خادم Plex**.
-- **مجلد على الهاتف:** تظهر كل الفيديوهات فيه أفلامًا ومسلسلات (الملفات المسماة مثل «Show S01E02» أو الموجودة في مجلدات «Season 1» تصبح مسلسلات)، مع الصور والتفاصيل من TMDB، وتُحمَّل ملفات الترجمة الموجودة بجانب الفيديو معه.
+- **مجلد على الهاتف:** تظهر كل الفيديوهات فيه أفلامًا ومسلسلات (الملفات المسماة مثل «Show S01E02» أو الموجودة في مجلدات «Season 1» تصبح مسلسلات)، مع الصور والتفاصيل من TMDB، وتُحمَّل ملفات الترجمة الموجودة بجانب الفيديو معه. ويمكن إضافة مجلد التنزيلات أيضًا (بإذن الوصول إلى جميع الملفات).
 - تُحفظ القائمة على الجهاز، فتعمل حتى دون اتصال بالإنترنت.
 - تحديث تلقائي لجميع القوائم مرة يوميًا، في الوقت الذي تختاره (الرابعة فجرًا ما لم تغيّره).
 - حالة كل قسم في القائمة: مباشر، أفلام، مسلسلات.
@@ -135,7 +135,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### Playlists
 - **M3U / M3U8 link**, a **file** on the phone, an **Xtream Codes account** (server, username, password), or a **Plex server**.
-- **A folder on the phone:** every video in it shows as movies and series ("Show S01E02" files or "Season 1" folders become series), with posters and details from TMDB; subtitle files next to a video load with it.
+- **A folder on the phone:** every video in it shows as movies and series ("Show S01E02" files or "Season 1" folders become series), with posters and details from TMDB; subtitle files next to a video load with it. The Download folder works too (with All files access).
 - Playlists are kept on the device, so they work offline.
 - Every playlist updates by itself once a day, at the time you choose (4 AM unless changed).
 - Per-section status for each playlist: Live, Movies, Series.
