@@ -43,18 +43,25 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - صفحة تفاصيل للفيلم أو المسلسل: القصة، والتقييم، و**طاقم التمثيل بالصور**، وتاريخ الإصدار، والمدة، والنوع، والإخراج، والبلد، والتصنيف العمري، والإعلان، والمواسم والحلقات.
 - **معلومات من TMDB:** تُستكمل معلومات الأفلام والمسلسلات تلقائيًا، حتى لقوائم M3U، بعد إضافة مفتاح TMDB المجاني الخاص بك في الإعدادات.
 - شعارات القنوات، وإن لم يتوفر شعار يظهر الحرف الأول بلون مميز.
+- **أين تشاهده:** خدمات البث التي يتوفر فيها العنوان في بلدك (Prime Video وNetflix وShahid…)، ويُفتح في تطبيقها (مع TMDB).
+- **الحلقات الجديدة:** إشعار عند صدور حلقات جديدة لمسلسل تتابعه.
+- **فحص القنوات:** اكتشف القنوات المباشرة التي لا تعمل وأخفِها.
 
 ### Plex
 - أضف خادم Plex الموجود في منزلك كقائمة، وتسجّل الدخول برمز في plex.tv/link دون كتابة كلمة المرور في التطبيق.
 - مكتبات الأفلام والمسلسلات بصور الخادم وقصصه وطاقم التمثيل، مع الاتصال بالشبكة المنزلية أولًا.
 - مزامنة موضع التوقف وما شاهدته مع تطبيقات Plex الأخرى في الاتجاهين، وترجمات الخادم، والتحويل من الخادم للملفات التي لا يشغّلها الهاتف.
 - **الموسيقى:** الفنانون والألبومات والأغاني، مع تشغيل الكل أو التشغيل العشوائي في الخلفية وفي أندرويد أوتو.
-- **قائمة المشاهدة** في Plex، و**الصور** بملء الشاشة مع التكبير وعرض الشرائح، و**البث المباشر** من موالف الخادم إن وُجد.
+- **قائمة المشاهدة** في Plex (مع أماكن مشاهدة ما لا يوجد على خادمك)، و**الصور** بملء الشاشة مع التكبير وعرض الشرائح، و**البث المباشر** من موالف الخادم إن وُجد.
+- تنزيل الأغاني للاستماع دون إنترنت.
 
 ### دليل البرامج (EPG)
 - البرنامج الحالي والتالي أسفل اسم القناة وفي المشغّل.
 - يعمل مع **Xtream**، ومع **قوائم M3U** عبر رابط XMLTV (من القائمة نفسها أو رابط تضيفه أنت، مع دعم ملفات ‎.xml.gz).
 - **تذكير:** اضغط على برنامج قادم ليصلك إشعار قبله بخمس دقائق، وتفتح منه القناة مباشرة.
+- **دليل بجدول زمني** (القائمة الجانبية): القنوات في صفوف والوقت بالعرض.
+- **المشاهدة الاستدراكية:** شاهد البرامج التي عُرضت، أو البرنامج الحالي من بدايته، إن كان مزوّدك يحتفظ بها (أرشيف Xtream أو catch-up في M3U).
+- **التسجيل:** سجّل قناة مباشرة الآن، أو برنامجًا في موعده من الدليل.
 
 ### المشغّل
 - يشغّل HLS وDASH وMPEG-TS وMP4 وMKV وRTSP وغيرها.
@@ -69,6 +76,8 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **Chromecast:** إرسال القناة إلى التلفاز.
 - **الشاشة المتعددة:** قناتان أو أربع قنوات مباشرة معًا، والضغط على أي شاشة ينقل الصوت إليها.
 - خيار "فتح باستخدام أنتخا" لأي رابط أو ملف فيديو من التطبيقات الأخرى.
+- **الصوت الليلي:** الكلام أوضح والمشاهد الصاخبة أهدأ.
+- **بيانات الهاتف:** حد أعلى للجودة وحد شهري للاستهلاك مع إشعار.
 
 ### الراديو
 - محطات من دليل Radio Browser العالمي: مصر، القرآن، عربي، أخبار، رياضة، موسيقى، والأكثر استماعًا، مع البحث بالاسم في جميع المحطات.
@@ -96,9 +105,11 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### ميزات أخرى
 - **العربية / English** من الزر في الأعلى أو من الإعدادات، أو حسب لغة الجهاز.
+- **المشاهدون:** لكل شخص مفضلته وسجله وموضع مشاهدته.
+- **Trakt:** يُرسل ما تشاهده إلى حسابك في Trakt (بتطبيق Trakt API الخاص بك).
 - **النسخ الاحتياطي والاستعادة:** القوائم والمفضلة والإعدادات والأقفال في ملف واحد.
 - **إشعار بالتحديثات** عند صدور إصدار جديد، وصفحة "حول التطبيق" تعرض الجديد.
-- **أندرويد TV:** تحكم كامل بجهاز التحكم، ويظهر في قائمة تطبيقات التلفاز.
+- **أندرويد TV:** تحكم كامل بجهاز التحكم، ويظهر في قائمة تطبيقات التلفاز، وتظهر أفلامك وحلقاتك في صف «متابعة المشاهدة» على الشاشة الرئيسية، مع البحث بالصوت.
 - شاشة واضحة تعرض الخطأ إذا توقف التطبيق، لتتمكن من إرساله.
 - يعمل على **أندرويد 5.0** والإصدارات الأحدث.
 
@@ -138,18 +149,25 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - Details page for movies and series: plot, rating, **cast with photos**, release date, length, genre, director, country, age rating, trailer, seasons and episodes.
 - **TMDB info:** movie and series details are filled in automatically, also for M3U playlists, once you add your own free TMDB key in Settings.
 - Channel logos, with a colored letter when there is none.
+- **Where to watch:** the streaming services that have a title in your country (Prime Video, Netflix, Shahid…), opened in their own app (with TMDB).
+- **New episodes:** a notification when a series you follow gets new episodes.
+- **Check channels:** find the live channels that do not work and hide them.
 
 ### Plex
 - Add the Plex server you have at home as a playlist; sign in with a code at plex.tv/link, never typing your password in the app.
 - Movie and TV libraries with the server's posters, plot and cast; your home network is tried first.
 - Resume and watched status synced both ways with your other Plex apps, server subtitles, and server conversion for files the phone cannot play.
 - **Music:** artists, albums and songs; play all or shuffle in the background and in Android Auto.
-- Your Plex **watchlist**, **photos** full screen with zoom and slideshow, and **live TV** from the server's tuner when it has one.
+- Your Plex **watchlist** (with where to watch what your server lacks), **photos** full screen with zoom and slideshow, and **live TV** from the server's tuner when it has one.
+- Download songs to listen offline.
 
 ### TV guide (EPG)
 - What is on now and next, under each channel and in the player.
 - Works with **Xtream**, and with **M3U playlists** through an XMLTV link (from the playlist or one you add; .xml.gz supported).
 - **Reminders:** tap a coming program to get a notification 5 minutes before it starts.
+- **Timeline guide** (side menu): channels in rows, time running across.
+- **Catch-up:** watch past programs again, or the current one from its start, when your provider keeps them (Xtream archive or M3U catch-up).
+- **Recording:** record a live channel now, or a program at its time from the guide.
 
 ### Player
 - Plays HLS, DASH, MPEG-TS, MP4, MKV, RTSP and more.
@@ -164,6 +182,8 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **Chromecast:** send the channel to your TV.
 - **Multiview:** 2 or 4 live channels at once; tap one to move the sound to it.
 - "Open with Antakha" for video links and files from other apps.
+- **Night sound:** speech louder and loud scenes quieter.
+- **Mobile data:** a lower quality limit and a monthly limit with a notification.
 
 ### Radio
 - Stations from the worldwide Radio Browser directory: Egypt, Quran, Arabic, News, Sports, Music and Top, plus search by name across all stations.
@@ -191,9 +211,11 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 
 ### More
 - **Arabic / English** from the top bar or Settings, or follow the phone language.
+- **Viewers:** each person has their own favorites, history and progress.
+- **Trakt:** what you watch is sent to your Trakt account (with your own Trakt API app).
 - **Backup & restore:** playlists, favorites, settings and locks in one file.
 - **Update notifications** when a new version is out, and an About screen with what is new.
-- **Android TV:** fully usable with the remote; appears in the TV launcher.
+- **Android TV:** fully usable with the remote; appears in the TV launcher; your movies and episodes in the home screen's Continue watching row; voice search.
 - A crash screen with the error to share.
 - Runs on **Android 5.0** and newer.
 
