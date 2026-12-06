@@ -111,6 +111,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **استهلاك الإنترنت:** الإجمالي والمتوسط اليومي، مقسّمًا إلى المباشر والأفلام والمسلسلات والراديو والتنزيلات وغيرها.
 
 ### ميزات أخرى
+- **أوقات الصلاة:** يتوقف التطبيق بضع دقائق عند كل أذان مع رسالة والوقت المتبقي، ثم يعود التشغيل وحده. المكان من اتصال الإنترنت (دون GPS) أو من مدينة تختارها، مع مراعاة التوقيت الصيفي.
 - **العربية / English** من الزر في الأعلى أو من الإعدادات، أو حسب لغة الجهاز.
 - **المشاهدون:** لكل شخص مفضلته وسجله وموضع مشاهدته.
 - **المزامنة بين الأجهزة:** المفضلة والسجل وموضع المشاهدة عبر ملف تختاره (مثلًا في Google Drive).
@@ -227,6 +228,7 @@ Free, no ads, no account. Antakha is a player only: it comes with no channels. A
 - **Internet use:** total and daily average, split into live, movies, series, radio, downloads and the rest.
 
 ### More
+- **Prayer times:** the app stops for a few minutes at each call to prayer, with a notice and the time left, then plays again by itself. The place comes from the internet connection (no GPS needed) or a city you choose; summer time is followed.
 - **Arabic / English** from the top bar or Settings, or follow the phone language.
 - **Viewers:** each person has their own favorites, history and progress.
 - **Sync between devices:** favorites, history and progress through a file you choose (for example in Google Drive).
